@@ -3,5 +3,6 @@ __pycache__/
 .ipynb_checkpoints/
 .DS_Store
 Thumbs.db
-.env
 *.key
+config.bat
+node_modules
